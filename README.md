@@ -1,2 +1,2 @@
-# kumar-shell-project
+# shell-project
 shell scripting project
